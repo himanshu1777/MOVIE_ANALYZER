@@ -1,0 +1,33 @@
+movie_id,title,genre,release_year,rating,director,duration
+1,Inception,Sci-Fi,2010,8.8,Christopher Nolan,148
+2,The Shawshank Redemption,Drama,1994,9.3,Frank Darabont,142
+3,The Dark Knight,Action,2008,9.0,Christopher Nolan,152
+4,Pulp Fiction,Crime,1994,8.9,Quentin Tarantino,154
+5,Interstellar,Sci-Fi,2014,8.7,Christopher Nolan,169
+6,Parasite,Thriller,2019,8.5,Bong Joon-ho,132
+7,Spirited Away,Animation,2001,8.6,Hayao Miyazaki,125
+8,Gladiator,Action,2000,8.5,Ridley Scott,155
+9,The Godfather,Crime,1972,9.2,Francis Ford Coppola,175
+10,Whiplash,Drama,2014,8.5,Damien Chazelle,106
+11,The Matrix,Sci-Fi,1999,8.7,Lana Wachowski,136
+12,Forrest Gump,Drama,1994,8.8,Robert Zemeckis,142
+13,Mad Max: Fury Road,Action,2015,8.1,George Miller,120
+14,Toy Story,Animation,1995,8.3,John Lasseter,81
+15,Get Out,Thriller,2017,7.8,Jordan Peele,104
+16,The Grand Budapest Hotel,Comedy,2014,8.1,Wes Anderson,99
+17,Arrival,Sci-Fi,2016,7.9,Denis Villeneuve,116
+18,Goodfellas,Crime,1990,8.7,Martin Scorsese,146
+19,Coco,Animation,2017,8.4,Lee Unkrich,105
+20,Knives Out,Thriller,2019,7.9,Rian Johnson,130
+21,Superbad,Comedy,2007,7.6,Greg Mottola,113
+22,1917,War,2019,8.2,Sam Mendes,119
+23,La La Land,Romance,2016,8.0,Damien Chazelle,128
+24,Dune: Part One,Sci-Fi,2021,8.0,Denis Villeneuve,155
+25,The Social Dilemma,Documentary,2020,7.6,Jeff Orlowski,94
+26,A Quiet Place,Thriller,2018,7.5,John Krasinski,90
+27,Spider-Man: Into the Spider-Verse,Animation,2018,8.4,Bob Persichetti,117
+28,The Prestige,Mystery,2006,8.5,Christopher Nolan,130
+29,Jurassic Park,Adventure,1993,8.2,Steven Spielberg,127
+30,The Truman Show,Comedy,1998,8.2,Peter Weir,103
+31,Before Sunrise,Romance,1995,8.1,Richard Linklater,101
+32,Oppenheimer,Biography,2023,8.3,Christopher Nolan,181
